@@ -6,13 +6,13 @@
 
 ## 2. Phân công trách nhiệm chính
 
-| Thành viên | Phần việc phụ trách | Sản phẩm chịu trách nhiệm |
-|---|---|---|
-| Long | Điều phối kỹ thuật, kiến trúc tổng thể, định dạng tệp nén chung, tích hợp và đóng gói | Tài liệu kiến trúc, giao diện module chung, bộ tích hợp chạy toàn hệ thống |
-| Thọ | Thuật toán Huffman | Mã hóa/giải mã Huffman, cây nhị phân, Min-Heap, dữ liệu mô phỏng cây và các bước mã hóa |
-| Tú | Thuật toán RLE | Mã hóa/giải mã RLE, xử lý chuỗi lặp, dữ liệu mô phỏng các đoạn lặp |
-| Việt | Thuật toán LZW | Mã hóa/giải mã LZW, từ điển mã, xử lý giới hạn từ điển, dữ liệu mô phỏng từ điển |
-| Phường | Bộ lựa chọn thuật toán, bộ kiểm thử chung, đo đạc và thống kê | Bộ chọn phương pháp nén, kết quả benchmark, bảng/biểu đồ so sánh và trang trình chiếu HTML điều phối |
+| Thành viên | Phần việc phụ trách |
+|---|---|
+| Long | Điều phối kỹ thuật, kiến trúc tổng thể, định dạng tệp nén chung, tích hợp và đóng gói |
+| Thọ | Thuật toán Huffman |
+| Tú | Thuật toán RLE |
+| Việt | Thuật toán LZW |
+| Phường | Bộ lựa chọn thuật toán, bộ kiểm thử chung, đo đạc và thống kê |
 
 ## 3. Tiến độ chi tiết theo tuần
 
