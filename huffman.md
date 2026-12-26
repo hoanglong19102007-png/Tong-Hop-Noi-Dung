@@ -1,14 +1,14 @@
-1.Huffman Coding là thuật toán nén dữ liệu không mất mát (Lossless Compression), được phát triển bởi David A. Huffman vào năm 1952.
+##1.Huffman Coding là thuật toán nén dữ liệu không mất mát (Lossless Compression), được phát triển bởi David A. Huffman vào năm 1952.
 
 Nguyên lý hoạt động:
  Ký tự xuất hiện càng nhiều thì thường được gán mã nhị phân càng ngắn.
  Ký tự xuất hiện càng ít thì thường được gán mã nhị phân càng dài.
  Mỗi ký tự được biểu diễn bằng một chuỗi bit riêng biệt.
  Khi giải nén, hệ thống có thể khôi phục chính xác dữ liệu ban đầu.
-2.Quy trình hoạt động của Huffman
-Bước 1: Đếm tần suất xuất hiện của các ký tự
+##2.Quy trình hoạt động của Huffman
+**Bước 1**: Đếm tần suất xuất hiện của các ký tự
 Hệ thống đọc dữ liệu đầu vào và đếm số lần xuất hiện của từng ký tự.
-Bước 2: Tạo cây Huffman
+**Bước 2**: Tạo cây Huffman
 Tạo một nút cho mỗi ký tự, giá trị nút bằng tần suất xuất hiện.
 Đưa tất cả các nút vào hàng đợi ưu tiên (Priority Queue).
 Lấy ra hai nút có tần suất nhỏ nhất.
@@ -16,12 +16,12 @@ Tạo một nút cha mới có tần suất bằng tổng hai nút con.
 Đưa nút cha trở lại hàng đợi.
 Lặp lại cho đến khi chỉ còn một nút duy nhất.
 Nút cuối cùng chính là gốc (Root) của cây Huffman.
-Bước 3: Sinh mã nhị phân cho từng ký tự
+**Bước 3**: Sinh mã nhị phân cho từng ký tự
 Sau khi tạo xong cây Huffman, hệ thống tiến hành gán mã nhị phân theo quy tắc:
 Nhánh bên trái: gán bit 0.
 Nhánh bên phải: gán bit 1.
 Mã của mỗi ký tự là đường đi từ nút gốc đến nút lá chứa ký tự đó.
-3.Các cấu trúc dữ liệu cần sử dụng trong Python
+##3.Các cấu trúc dữ liệu cần sử dụng trong Python
 Để triển khai thuật toán Huffman, cần sử dụng các cấu trúc dữ liệu sau:
 | Cấu trúc dữ liệu | Thư viện |	Chức năng |
 |---||---|
