@@ -50,6 +50,7 @@ Thay từng ký tự bằng mã Huffman:
 | B	| 110 |
 | R	| 111 |
 | A	| 0 |
+
 Chuỗi sau khi mã hóa:
 01101110100010101101110
 Tổng số bit sau mã hóa:
