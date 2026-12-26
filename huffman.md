@@ -35,7 +35,9 @@ Mã của mỗi ký tự là đường đi từ nút gốc đến nút lá chứ
 | String | Có sẵn trong Python |	Lưu chuỗi mã nhị phân |
 ## 4.Ví dụ minh họa kết quả mã hóa
 dữ liệu ban đầu:
+
 ABRACADABRA
+
 Thay từng ký tự bằng mã Huffman:
 | Ký tự | Mã |
 |---|---|
