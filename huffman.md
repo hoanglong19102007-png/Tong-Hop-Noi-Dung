@@ -66,7 +66,7 @@ Tổng số bit sau mã hóa:
 Nếu sử dụng mã ASCII 8 bit cho mỗi ký tự:
 
 \[
-11\times8=88\text{ bit}
+11x8=88text{ bit}
 \]
 
 Như vậy, dữ liệu mã hóa cần 23 bit thay vì 88 bit, chưa tính thông tin phụ trợ để giải nén.
