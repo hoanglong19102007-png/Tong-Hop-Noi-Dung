@@ -54,13 +54,19 @@ Thay từng ký tự bằng mã Huffman:
 | A	| 0 |
 
 Chuỗi sau khi mã hóa:
+
 01101110100010101101110
+
 Tổng số bit sau mã hóa:
+
 \[
 5(1)+2(3)+2(3)+1(3)+1(3)=23
 \]
+
 Nếu sử dụng mã ASCII 8 bit cho mỗi ký tự:
+
 \[
 11\times8=88\text{ bit}
 \]
+
 Như vậy, dữ liệu mã hóa cần 23 bit thay vì 88 bit, chưa tính thông tin phụ trợ để giải nén.
