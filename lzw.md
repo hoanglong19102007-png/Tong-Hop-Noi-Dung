@@ -67,23 +67,23 @@ Lưu ý về trường hợp đặc biệt: Tình huống new chưa có trong t�
 ## Ví dụ minh họa:
 **Giả sử cần nén chuỗi ABABABA với bảng chữ cái chỉ gồm A và B. Để dễ theo dõi, từ điển khởi tạo được rút gọn là {1: "A", 2: "B"}, mã mới bắt đầu từ 3.
 Quá trình tạo mã
-Bước P hiện tại	 Ký tự C 	Kiểm tra P + C          	Mã xuất / Từ điển mới
-1	     A	       B	      AB chưa có    	        Xuất 1 (A), thêm 3: AB
-2      	 B	       A	      BA chưa có	            Xuất 2 (B), thêm 4: BA
-3  	     A          B	      AB đã có (3)            	Cập nhật P = AB
-4	     AB	       A	      ABA chưa có	            Xuất 3 (AB), thêm 5: ABA
-5	     A	       B	      AB đã có (3)	            Cập nhật P = AB
-6	     AB	       A	      ABA đã có (5)         	Cập nhật P = ABA
-Kết thúc ABA	 (hết)	          —	                    Xuất 5 (ABA)
+| Bước | P hiện tại	| Ký tự C |	Kiểm tra P + C | Mã xuất / Từ điển mới |
+|  1   | A	        | B	      | AB chưa có     | Xuất 1 (A), thêm 3: AB|
+|  2   | B	        | A	      | BA chưa có	   | Xuất 2 (B), thêm 4: BA|
+|  3   | A          | B	      | AB đã có (3)   | Cập nhật P = AB|       |      
+|  4   | AB	        | A	      | ABA chưa có	   | Xuất 3 (AB), thêm 5: ABA|
+|  5   | A	        | B	      | AB đã có (3)   | Cập nhật P = AB|       
+|  6   | AB         | A	      | ABA đã có (5)  | Cập nhật P = AB0A|
+|Kết thúc| ABA	    | (hết)	  |        —	   | Xuất 5 (ABA)|
 
 **Kết quả sau khi mã hóa: [1, 2, 3, 5] (từ 7 ký tự gốc rút xuống còn 4 mã).
 ## Quá trình giải mã [1, 2, 3, 5]
 Bắt đầu với từ điển khởi tạo {1: "A", 2: "B"}, mã mới từ 3:
-Bước	Mã đọc (new)	Tra từ điển	 Chuỗi xuất (S)	 Thêm vào từ điển
-1	    1	            dict[1]	     A	             (chưa thêm)
-2	    2	            dict[2]	     B  	         3: A + B = AB
-3	    3	            dict[3]	     AB	             4: B + A = BA
-4	    5	            Chưa có 	 AB + A = ABA 	 5: AB + A = ABA
+|Bước| Mã đọc (new) | Tra từ điển |	 Chuỗi xuất (S) | Thêm vào từ điển|
+|1	 |   1	        |    dict[1]  |	     A	        |  (chưa thêm)|
+|2 	 |   2	        |    dict[2]  |      B  	    |  3: A + B = AB
+3	 |   3	        |    dict[3]  |	     AB	        |  4: B + A = BA|
+4	 |   5	        |    Chưa có  |	 AB + A = ABA 	|  5: AB + A = ABA|
 
 **Ghép các chuỗi đã xuất: A + B + AB + ABA = ABABABA, trùng khớp hoàn toàn với dữ liệu gốc. Ở bước 4, mã 5 chưa kịp tồn tại khi đọc đến, nên thuật toán áp dụng quy tắc đặc biệt dict[old] + C = dict[3] + "A" = "ABA" để khôi phục chính xác.
 
